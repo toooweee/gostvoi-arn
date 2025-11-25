@@ -1,0 +1,334 @@
+@use "../utils/mixins" as *;
+@use "../utils/media" as *;
+
+.directions {
+  padding-block: 120px;
+
+  &__title {
+    @include fluid-text(44, 60);
+    font-weight: 800;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 60px;
+  }
+}
+
+.direction {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 40px;
+  background-color: var(--color-light);
+  border-radius: 30px;
+
+  @include tablet {
+    flex-direction: column;
+    padding: 30px;
+    gap: 30px;
+  }
+
+  @include mobile {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  &__card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 470px;
+    background-color: var(--color-light);
+    border-radius: var(--border-radius);
+    padding: 74px 20px 40px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+
+    @include tablet {
+      max-width: 100%;
+      padding: 60px 15px 30px;
+    }
+
+    @include mobile {
+      padding: 50px 10px 20px;
+      min-width: auto;
+    }
+
+    &-title {
+      @include fluid-text(18, 25);
+      background: linear-gradient(#6bd291, #44ad83);
+      color: white;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 21px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 20px 24px;
+      border-top-left-radius: var(--border-radius);
+      border-top-right-radius: var(--border-radius);
+
+      &::before {
+        content: url("../../images/icons/white-message.svg");
+        display: block;
+        width: 44px;
+        height: 44px;
+      }
+
+      @include mobile {
+        @include fluid-text(16, 20);
+        padding: 15px 20px;
+        gap: 15px;
+
+        &::before {
+          width: 35px;
+          height: 35px;
+        }
+      }
+    }
+
+    &-body {
+      margin-top: 30px;
+      @include fluid-text(14, 18);
+      font-weight: 800;
+
+      @include mobile {
+        margin-top: 20px;
+        @include fluid-text(12, 16);
+      }
+    }
+
+    &-list {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      @include mobile {
+        margin-top: 15px;
+        gap: 8px;
+      }
+    }
+
+    &-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      &::before {
+        content: url("../../images/icons/blue-circle.svg");
+        flex: 0 0 8px;
+      }
+
+      @include mobile {
+        font-size: 14px;
+        gap: 6px;
+
+        &::before {
+          flex: 0 0 6px;
+        }
+      }
+    }
+
+    &-actions {
+      margin-top: 25px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+
+      @include mobile {
+        margin-top: 20px;
+        gap: 10px;
+        flex-direction: column;
+
+        .button {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  &__slider-wrapper {
+    overflow: hidden;
+    border-radius: var(--border-radius);
+    height: 100%;
+  }
+
+  &__list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    height: 100%;
+
+    .direction__item {
+      flex: 0 0 283px;
+      height: 380px;
+      scroll-snap-align: start;
+
+      @include tablet {
+        flex: 0 0 250px;
+        height: 340px;
+      }
+
+      @include mobile {
+        flex: 0 0 200px;
+        height: 280px;
+      }
+    }
+
+    @include mobile {
+      gap: 10px;
+    }
+  }
+}
+
+.project-nav {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @include tablet {
+    min-width: auto;
+    gap: 20px;
+  }
+
+  @include mobile {
+    gap: 15px;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__label {
+    @include fluid-text(16, 20);
+    font-weight: 800;
+    color: var(--color-dark-blue);
+
+    @include mobile {
+      @include fluid-text(14, 18);
+    }
+  }
+
+  &__controls {
+    display: flex;
+    gap: 10px;
+
+    @include mobile {
+      gap: 5px;
+    }
+  }
+}
+
+.direction__item {
+  position: relative;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  cursor: pointer;
+  min-height: 100%;
+
+  &-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+    z-index: 1;
+  }
+
+  &:hover &-bg {
+    transform: scale(1.1);
+  }
+
+  &-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent 40%);
+    color: white;
+
+    @include tablet {
+      padding: 25px;
+    }
+
+    @include mobile {
+      padding: 20px;
+    }
+  }
+
+  &-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  &-title {
+    font-size: clamp(20px, 3.5vw, 24px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--color-light);
+
+    @include mobile {
+      font-size: clamp(16px, 5vw, 20px);
+    }
+  }
+}
+
+.button--small {
+  padding: 6px 16px;
+  font-size: 18px;
+  height: auto;
+  font-weight: 400;
+  background-color: var(--color-light);
+  color: var(--color-dark-blue);
+
+  @include mobile {
+    padding: 4px 12px;
+    font-size: 14px;
+  }
+}
+
+.directions {
+  @include tablet {
+    padding-block: 80px;
+  }
+
+  @include mobile {
+    padding-block: 60px;
+  }
+
+  &__title {
+    @include mobile {
+      @include fluid-text(30, 44);
+    }
+  }
+
+  &__list {
+    @include tablet {
+      margin-top: 40px;
+      gap: 40px;
+    }
+
+    @include mobile {
+      margin-top: 30px;
+      gap: 30px;
+    }
+  }
+}

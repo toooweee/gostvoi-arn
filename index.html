@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Агентство развития Норильска | комплексное развитие города, бизнеса и
+      туризма
+    </title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner container">
+        <a href="#" class="header__logo logo">
+          <img
+            src="./src/assets/images/elements/logo.svg"
+            alt="logo"
+            class="logo__image"
+            width="215"
+            height="53"
+            loading="lazy"
+          />
+        </a>
+
+        <nav class="header__menu hidden-tablet">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Об агентстве</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Направления</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Новости и анонсы</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Галерея</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Материалы</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button class="header__search-button icon-button icon-button--search">
+            <svg
+              class="icon-button__icon"
+              width="29"
+              height="29"
+              viewBox="0 0 29 29"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M7.31522 0.962816C13.4328 -1.64158 20.465 1.22438 23.0456 7.30812C24.8663 11.6011 23.9938 16.3782 21.1751 19.7354L29 27.5769L27.4954 29L19.7128 21.201C18.8239 21.9476 17.8119 22.5787 16.6871 23.0577C10.5695 25.6626 3.53618 22.7974 0.955331 16.7137C-1.62538 10.6297 1.19747 3.56776 7.31522 0.962816ZM21.1232 8.12606C18.97 3.04997 13.1365 0.712309 8.11532 2.85005C3.0941 4.98809 0.723167 10.8195 2.8764 15.8958C5.0297 20.9714 10.8647 23.3079 15.8856 21.1704C20.9065 19.0323 23.2762 13.2021 21.1232 8.12606Z"
+                fill="#113B56"
+              />
+            </svg>
+          </button>
+
+          <button class="header__button button hidden-mobile">
+            Предложить идею
+          </button>
+
+          <button class="header__burger-button visible-tablet">
+            <span class="header__burger-button-line"></span>
+            <span class="header__burger-button-line"></span>
+            <span class="header__burger-button-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img
+          src="./src/assets/images/backgrounds/hero.jpg"
+          alt="hero image"
+          class="hero__image"
+          width="1920"
+          loading="lazy"
+        />
+
+        <h1 class="hero__title">
+          <div class="hero__title-inner container">
+            Агентство развития <br />
+
+            <span class="hero__title-city">Норильска</span>
+            <span class="hero__title-name">Визионеры Арктики</span>
+          </div>
+        </h1>
+      </section>
+
+      <section class="bird">
+        <div class="bird__container container">
+          <h2 class="bird__title">
+            Будущее создаётся вместе <br />
+            и начинается с идей
+          </h2>
+
+          <div class="bird__body">
+            <div class="bird__visual">
+              <svg
+                width="282"
+                height="276"
+                viewBox="0 0 282 276"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.8487 0C11.8487 5.88632 12.0631 11.7174 12.492 17.4933L163.276 40.5692L30.2312 94.9542L1.4557 106.732C0.947229 106.954 0.460056 107.221 0 107.528C2.03121 112.63 4.20912 117.671 6.53373 122.652L7.02461 122.884L38.9316 114.419L166.779 80.8734L80.91 175.447L4.7395 259.302C8.77935 263.432 12.9151 267.474 17.1468 271.428L103.101 196.982L199.414 113.574L165.459 237.518L156.894 268.761C156.894 269.026 156.759 269.291 156.708 269.556C161.854 271.842 167.067 273.99 172.348 276C172.74 275.454 173.064 274.865 173.313 274.244L185.416 245.917L240.919 115.81V115.479L264.108 262.714C269.982 263.079 275.957 263.278 281.865 263.278V68.8136L254.748 53.8052C253.435 53.0858 252.404 51.9588 251.818 50.6022C251.233 49.2456 251.126 47.7367 251.514 46.3139C251.902 44.891 252.764 43.6353 253.962 42.745C255.161 41.8547 256.629 41.3806 258.133 41.3975H282V0H239.683V23.3575C239.7 24.8301 239.216 26.2664 238.306 27.4396C237.397 28.6127 236.113 29.4558 234.66 29.8357C233.206 30.2157 231.664 30.1108 230.278 29.5376C228.892 28.9645 227.74 27.9557 227.005 26.6707L211.585 0H11.8487Z"
+                  fill="url(#animated-gradient)"
+                />
+                <path
+                  d="M11.8487 0C11.8487 5.88632 12.0631 11.7174 12.492 17.4933L163.276 40.5692L30.2312 94.9542L1.4557 106.732C0.947229 106.954 0.460056 107.221 0 107.528C2.03121 112.63 4.20912 117.671 6.53373 122.652L7.02461 122.884L38.9316 114.419L166.779 80.8734L80.91 175.447L4.7395 259.302C8.77935 263.432 12.9151 267.474 17.1468 271.428L103.101 196.982L199.414 113.574L165.459 237.518L156.894 268.761C156.894 269.026 156.759 269.291 156.708 269.556C161.854 271.842 167.067 273.99 172.348 276C172.74 275.454 173.064 274.865 173.313 274.244L185.416 245.917L240.919 115.81V115.479L264.108 262.714C269.982 263.079 275.957 263.278 281.865 263.278V68.8136L254.748 53.8052C253.435 53.0858 252.404 51.9588 251.818 50.6022C251.233 49.2456 251.126 47.7367 251.514 46.3139C251.902 44.891 252.764 43.6353 253.962 42.745C255.161 41.8547 256.629 41.3806 258.133 41.3975H282V0H239.683V23.3575C239.7 24.8301 239.216 26.2664 238.306 27.4396C237.397 28.6127 236.113 29.4558 234.66 29.8357C233.206 30.2157 231.664 30.1108 230.278 29.5376C228.892 28.9645 227.74 27.9557 227.005 26.6707L211.585 0H11.8487Z"
+                  fill="url(#animated-gradient)"
+                />
+                <defs>
+                  <linearGradient
+                    id="animated-gradient"
+                    x1="14.4742"
+                    y1="267.576"
+                    x2="34.5662"
+                    y2="-10.463"
+                    gradientUnits="userSpaceOnUse"
+                  >
+                    <stop offset="0" class="stop-color-1" />
+                    <stop offset="1" class="stop-color-2" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <div class="bird__info">
+              <h3 class="bird__subtitle">
+                Объединяем усилия жителей, власти и бизнеса, чтобы <br />
+                превращать идеи в реальные изменения:
+              </h3>
+
+              <ul class="bird__info-list">
+                <li class="bird__info-item">
+                  Развиваем инфраструктуру, культуру и экономику
+                </li>
+                <li class="bird__info-item">
+                  Задаём направление долгосрочных изменений
+                </li>
+                <li class="bird__info-item">
+                  Формируем доверие и стандарты качества
+                </li>
+                <li class="bird__info-item">
+                  Транслируем уникальность территории на Российской и
+                  международной арене
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="directions">
+        <div class="directions__container container">
+          <h2 class="directions__title">Наши направления</h2>
+
+          <ul class="directions__list">
+            <li class="direction">
+              <div class="direction__card">
+                <h3 class="direction__card-title">Обучение и команды</h3>
+
+                <p class="direction__card-body">
+                  Программа «Обучение городских команд и развитие сервисов»
+                </p>
+
+                <ul class="direction__card-list">
+                  <li class="direction__card-item">
+                    Обучаем предпринимательству школьников, студентов и
+                    начинающих бизнесменов
+                  </li>
+                  <li class="direction__card-item">
+                    Оказываем экспертную помощь действующим компаниям
+                  </li>
+                  <li class="direction__card-item">
+                    Готовим специалистов и помогаем каждому раскрыть свой
+                    потенциал
+                  </li>
+                  <li class="direction__card-item">
+                    Создаём условия для роста бизнеса, развиваем сервисные и
+                    инфраструктурные решения
+                  </li>
+                </ul>
+
+                <div class="direction__card-actions">
+                  <button class="button button--transparent">Подробнее</button>
+                  <button class="button">Смотреть все проекты</button>
+                </div>
+              </div>
+
+              <div class="project-nav hidden-tablet">
+                <div class="project-nav__header">
+                  <p class="project-nav__label">Проекты</p>
+
+                  <div class="project-nav__controls">
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="prev"
+                    >
+                      &lt;
+                    </button>
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="next"
+                    >
+                      &gt;
+                    </button>
+                  </div>
+                </div>
+
+                <div class="direction__slider-wrapper">
+                  <ul class="direction__list">
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/1.png&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/2.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/1.png&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          ></button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div class="direction__item-bg"></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Городские<br />проекты
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          ></button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="direction">
+              <div class="direction__card">
+                <h3 class="direction__card-title">Обучение и команды</h3>
+
+                <p class="direction__card-body">
+                  Программа «Обучение городских команд и развитие сервисов»
+                </p>
+
+                <ul class="direction__card-list">
+                  <li class="direction__card-item">
+                    Обучаем предпринимательству школьников, студентов и
+                    начинающих бизнесменов
+                  </li>
+                  <li class="direction__card-item">
+                    Оказываем экспертную помощь действующим компаниям
+                  </li>
+                  <li class="direction__card-item">
+                    Готовим специалистов и помогаем каждому раскрыть свой
+                    потенциал
+                  </li>
+                  <li class="direction__card-item">
+                    Создаём условия для роста бизнеса, развиваем сервисные и
+                    инфраструктурные решения
+                  </li>
+                </ul>
+
+                <div class="direction__card-actions">
+                  <button class="button button--transparent">Подробнее</button>
+                  <button class="button">Смотреть все проекты</button>
+                </div>
+              </div>
+
+              <div class="project-nav hidden-tablet">
+                <div class="project-nav__header">
+                  <p class="project-nav__label">Проекты</p>
+
+                  <div class="project-nav__controls">
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="prev"
+                    >
+                      &lt;
+                    </button>
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="next"
+                    >
+                      &gt;
+                    </button>
+                  </div>
+                </div>
+
+                <div class="direction__slider-wrapper">
+                  <ul class="direction__list">
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/3.png&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/4.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/3.png&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          ></button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div class="direction__item-bg"></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Городские<br />проекты
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          ></button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="direction">
+              <div class="direction__card">
+                <h3 class="direction__card-title">Обучение и команды</h3>
+
+                <p class="direction__card-body">
+                  Программа «Обучение городских команд и развитие сервисов»
+                </p>
+
+                <ul class="direction__card-list">
+                  <li class="direction__card-item">
+                    Обучаем предпринимательству школьников, студентов и
+                    начинающих бизнесменов
+                  </li>
+                  <li class="direction__card-item">
+                    Оказываем экспертную помощь действующим компаниям
+                  </li>
+                  <li class="direction__card-item">
+                    Готовим специалистов и помогаем каждому раскрыть свой
+                    потенциал
+                  </li>
+                  <li class="direction__card-item">
+                    Создаём условия для роста бизнеса, развиваем сервисные и
+                    инфраструктурные решения
+                  </li>
+                </ul>
+
+                <div class="direction__card-actions">
+                  <button class="button button--transparent">Подробнее</button>
+                  <button class="button">Смотреть все проекты</button>
+                </div>
+              </div>
+
+              <div class="project-nav hidden-tablet">
+                <div class="project-nav__header">
+                  <p class="project-nav__label">Проекты</p>
+
+                  <div class="project-nav__controls">
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="prev"
+                    >
+                      &lt;
+                    </button>
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="next"
+                    >
+                      &gt;
+                    </button>
+                  </div>
+                </div>
+
+                <div class="direction__slider-wrapper">
+                  <ul class="direction__list">
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/6.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/7.png&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/6.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          ></button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li class="direction">
+              <div class="direction__card">
+                <h3 class="direction__card-title">Обучение и команды</h3>
+
+                <p class="direction__card-body">
+                  Программа «Обучение городских команд и развитие сервисов»
+                </p>
+
+                <ul class="direction__card-list">
+                  <li class="direction__card-item">
+                    Обучаем предпринимательству школьников, студентов и
+                    начинающих бизнесменов
+                  </li>
+                  <li class="direction__card-item">
+                    Оказываем экспертную помощь действующим компаниям
+                  </li>
+                  <li class="direction__card-item">
+                    Готовим специалистов и помогаем каждому раскрыть свой
+                    потенциал
+                  </li>
+                  <li class="direction__card-item">
+                    Создаём условия для роста бизнеса, развиваем сервисные и
+                    инфраструктурные решения
+                  </li>
+                </ul>
+
+                <div class="direction__card-actions">
+                  <button class="button button--transparent">Подробнее</button>
+                  <button class="button">Смотреть все проекты</button>
+                </div>
+              </div>
+
+              <div class="project-nav hidden-tablet">
+                <div class="project-nav__header">
+                  <p class="project-nav__label">Проекты</p>
+
+                  <div class="project-nav__controls">
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="prev"
+                    >
+                      &lt;
+                    </button>
+                    <button
+                      class="project-nav__btn icon-button icon-button--angle"
+                      data-dir="next"
+                    >
+                      &gt;
+                    </button>
+                  </div>
+                </div>
+
+                <div class="direction__slider-wrapper">
+                  <ul class="direction__list">
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/4.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/5.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          >
+                            <svg
+                              width="17"
+                              height="16"
+                              viewBox="0 0 17 16"
+                              fill="none"
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path
+                                d="M2.33809e-05 8.36731L2.37181e-05 7.12864L13.9738 7.12224L7.72734 0.875803L8.60321 -6.19107e-05L16.3512 7.74798L8.60321 15.496L7.72734 14.6202L13.9738 8.37372L2.33809e-05 8.36731Z"
+                                fill="#113B56"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+
+                    <li class="direction__item">
+                      <div
+                        class="direction__item-bg"
+                        style="
+                          background-image: url(&quot;src/assets/images/backgrounds/4.jpg&quot;);
+                        "
+                      ></div>
+                      <div class="direction__item-content">
+                        <div class="direction__item-header">
+                          <h4 class="direction__item-title">
+                            Азбука<br />предпринимателя
+                          </h4>
+                          <button
+                            class="direction__item-button icon-button icon-button--arrow"
+                          ></button>
+                        </div>
+                        <button class="button button--small">
+                          Городская среда
+                        </button>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <section class="footer__card"></section>
+
+      <section class="footer__items">
+        <div class="">
+          <ul class="footer__nav"></ul>
+          <ul class="footer__nav"></ul>
+          <ul class="footer__nav"></ul>
+        </div>
+
+        <div class="footer-links"></div>
+
+        <div class="footer-info"></div>
+      </section>
+    </footer>
+
+    <!--
+    <button class="button">Предложить идею</button>
+    <button class="button button--white">Отправить идею</button>
+    <button class="button button--transparent">Подробнее</button>
+    -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

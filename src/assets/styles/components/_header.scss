@@ -1,0 +1,101 @@
+@use "../utils/mixins" as *;
+@use "../utils/media" as *;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background-color: var(--color-light);
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    column-gap: 52.5px;
+    min-height: var(--header-height);
+    font-size: 18px;
+
+    @include desktop {
+      column-gap: 22.5px;
+    }
+
+    @include mobile-s {
+      column-gap: 5.5px;
+    }
+  }
+
+  &__logo {
+    flex-shrink: 0;
+
+    @include desktop {
+      width: 180px;
+    }
+  }
+
+  &__menu {
+    &-list {
+      display: flex;
+      column-gap: 20px;
+
+      @include desktop {
+        column-gap: 15px;
+      }
+    }
+
+    &-link {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      height: 60px;
+      white-space: nowrap;
+
+      position: relative;
+
+      @include hover {
+        &::after {
+          width: 100%;
+        }
+      }
+
+      &::after {
+        content: "";
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        translate: -50%;
+        width: 0;
+        height: 2px;
+        background-color: currentColor;
+        transition-duration: var(--transition-duration);
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    column-gap: 10px;
+  }
+
+  &__burger-button {
+    @include circle(55px);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 6px;
+    background-color: var(--color-dark-blue);
+    color: var(--color-light);
+    border: none;
+
+    &-line {
+      display: inline-flex;
+      width: 20px;
+      height: 2px;
+      background-color: currentColor;
+    }
+  }
+}

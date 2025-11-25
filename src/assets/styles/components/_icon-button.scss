@@ -1,0 +1,42 @@
+@use "../utils/mixins" as *;
+
+.icon-button {
+  @include circle(50px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  color: var(--color-light);
+  background-color: transparent;
+  border: 1px solid currentColor;
+
+  &__icon {
+    fill: currentColor;
+    stroke: currentColor;
+  }
+
+  &--search {
+    @include circle(55px);
+
+    border: none;
+    background-color: var(--color-grey);
+    color: var(--color-dark-blue);
+  }
+
+  &--arrow {
+    @include circle(40px);
+
+    border: none;
+    color: var(--color-dark-blue);
+    background-color: var(--color-light);
+  }
+
+  &--angle {
+    color: var(--color-dark-blue);
+  }
+
+  &--icon-messangers {
+  }
+}

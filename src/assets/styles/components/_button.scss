@@ -1,0 +1,54 @@
+@use "../utils/mixins" as *;
+@use "../utils/media" as *;
+
+.button {
+  @include flex-center(true);
+
+  font-weight: 800;
+
+  height: var(--button-height);
+  padding-inline: 20px;
+
+  border: 1px solid transparent;
+  border-radius: var(--button-radius);
+
+  color: var(--color-light);
+  background-color: var(--color-dark-blue);
+
+  white-space: nowrap;
+
+  transition-duration: var(--transition-duration);
+
+  @include hover {
+    background-color: #85d2e5;
+    color: var(--color-dark-blue);
+  }
+
+  &--white {
+    color: var(--color-dark-blue);
+    background-color: var(--color-light);
+    border-color: transparent;
+
+    @include hover {
+      color: var(--color-light);
+      background-color: var(--color-dark-blue);
+    }
+  }
+
+  &--white-alt {
+    @include hover {
+      color: #939393;
+    }
+  }
+
+  &--transparent {
+    color: var(--color-dark-blue);
+    border-color: currentColor;
+    background-color: transparent;
+
+    @include hover {
+      color: var(--color-light);
+      background-color: var(--color-dark-blue);
+    }
+  }
+}
